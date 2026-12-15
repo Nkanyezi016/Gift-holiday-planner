@@ -1,0 +1,110 @@
+/* MPHO design tokens. Light comes from the top left; every surface is either raised from or pressed into the one below. */
+:root {
+  --font: 'Figtree Variable', system-ui, sans-serif;
+  --display: 'Gabarito Variable', 'Figtree Variable', system-ui, sans-serif;
+
+  --page: #c6b8f2;
+  --page-2: #d9cff8;
+  --panel: #fbf4ef;
+  --surface: #fefaf7;
+  --surface-2: #f6ebe7;
+  --sunk: #f3e8e6;
+
+  --ink: #37274f;
+  --ink-2: #67577f;
+  --line: rgb(90 60 130 / 0.13);
+
+  --lav: #7f68d6;
+  --lav-deep: #6149bd;
+  --lav-hi: #9c88ea;
+  --lav-soft: #e6dcfa;
+  --lav-soft-2: #d9cbf6;
+  --pink: #e57a9b;
+  --pink-deep: #ab3c62;
+  --pink-soft: #fbd9df;
+  --pink-soft-2: #f6c4ce;
+  --mint: #4ba27a;
+  --mint-deep: #20694a;
+  --mint-soft: #d5f0e1;
+  --mint-soft-2: #bde5cf;
+  --blue: #4a8fd3;
+  --blue-deep: #27619c;
+  --blue-soft: #d5e7fa;
+  --blue-soft-2: #bed9f5;
+  --gold: #c9932e;
+  --gold-deep: #7d5608;
+  --gold-soft: #fcebc6;
+  --gold-soft-2: #f8dca0;
+
+  --side: linear-gradient(165deg, #9b87e8 0%, #8471da 48%, #7460cc 100%);
+  --on-side: #fff;
+
+  --hi: rgb(255 255 255 / 0.95);
+  --lo: rgb(104 72 146 / 0.17);
+  --raise-1: 3px 4px 9px var(--lo), -3px -3px 8px var(--hi), inset 1px 1px 1.5px rgb(255 255 255 / 0.9), inset -1px -2px 3px rgb(140 95 160 / 0.09);
+  --raise-2: 8px 11px 24px var(--lo), -7px -7px 18px var(--hi), inset 1.5px 1.5px 2px rgb(255 255 255 / 0.95), inset -2px -3px 6px rgb(140 95 160 / 0.1);
+  --raise-3: 18px 26px 60px rgb(70 44 110 / 0.34), inset 1.5px 1.5px 2px rgb(255 255 255 / 0.95), inset -2px -3px 6px rgb(140 95 160 / 0.1);
+  --press: inset 3px 4px 8px rgb(104 72 146 / 0.18), inset -3px -3px 7px rgb(255 255 255 / 0.9);
+  --clay: 4px 7px 14px rgb(84 58 160 / 0.32), inset 2px 2px 4px rgb(255 255 255 / 0.4), inset -2px -4px 7px rgb(45 20 100 / 0.24);
+  --clay-sm: 2px 4px 8px rgb(84 58 130 / 0.26), inset 1.5px 1.5px 3px rgb(255 255 255 / 0.5), inset -1.5px -2.5px 4px rgb(45 20 100 / 0.16);
+
+  --r-s: 12px;
+  --r-m: 18px;
+  --r-l: 26px;
+  --r-xl: 38px;
+  --ease: cubic-bezier(0.3, 1.3, 0.5, 1);
+  color-scheme: light;
+}
+
+/* The evening look: the same clay after sunset, not an inversion. */
+:root[data-theme='evening'] {
+  --page: #221a38;
+  --page-2: #32274f;
+  --panel: #352b52;
+  --surface: #43375f;
+  --surface-2: #3b3058;
+  --sunk: #2c2346;
+
+  --ink: #f6effc;
+  --ink-2: #c6b8dc;
+  --line: rgb(230 210 255 / 0.14);
+
+  --lav: #957fe8;
+  --lav-deep: #cdbffc;
+  --lav-hi: #a896f0;
+  --lav-soft: #54467d;
+  --lav-soft-2: #493c6f;
+  --pink: #d9688e;
+  --pink-deep: #ffbccd;
+  --pink-soft: #66405f;
+  --pink-soft-2: #573652;
+  --mint: #46a073;
+  --mint-deep: #a9e8c8;
+  --mint-soft: #345a5a;
+  --mint-soft-2: #2c4d4f;
+  --blue: #3d83d8;
+  --blue-deep: #b5d8fb;
+  --blue-soft: #3b5280;
+  --blue-soft-2: #33466f;
+  --gold: #c08a22;
+  --gold-deep: #fbdc9a;
+  --gold-soft: #65533f;
+  --gold-soft-2: #564635;
+
+  --side: linear-gradient(165deg, #5d4b9c 0%, #493a80 50%, #3b2e6b 100%);
+  --hi: rgb(130 108 180 / 0.16);
+  --lo: rgb(10 4 26 / 0.42);
+  --raise-1: 3px 4px 9px var(--lo), -2px -2px 7px var(--hi), inset 1px 1px 1.5px rgb(255 255 255 / 0.12), inset -1px -2px 3px rgb(0 0 0 / 0.16);
+  --raise-2: 8px 11px 24px var(--lo), -5px -5px 16px var(--hi), inset 1.5px 1.5px 2px rgb(255 255 255 / 0.12), inset -2px -3px 6px rgb(0 0 0 / 0.18);
+  --raise-3: 18px 26px 70px rgb(0 0 0 / 0.6), inset 1.5px 1.5px 2px rgb(255 255 255 / 0.14), inset -2px -3px 6px rgb(0 0 0 / 0.18);
+  --press: inset 3px 4px 8px rgb(8 2 24 / 0.5), inset -2px -2px 6px rgb(150 128 200 / 0.14);
+  color-scheme: dark;
+}
+
+/* Tints: a card, badge or banner picks one and everything inside follows. */
+.t-lav { --t: var(--lav); --t-deep: var(--lav-deep); --t-soft: var(--lav-soft); --t-soft-2: var(--lav-soft-2); }
+.t-pink { --t: var(--pink); --t-deep: var(--pink-deep); --t-soft: var(--pink-soft); --t-soft-2: var(--pink-soft-2); }
+.t-mint { --t: var(--mint); --t-deep: var(--mint-deep); --t-soft: var(--mint-soft); --t-soft-2: var(--mint-soft-2); }
+.t-blue { --t: var(--blue); --t-deep: var(--blue-deep); --t-soft: var(--blue-soft); --t-soft-2: var(--blue-soft-2); }
+.t-gold { --t: var(--gold); --t-deep: var(--gold-deep); --t-soft: var(--gold-soft); --t-soft-2: var(--gold-soft-2); }
+.t-plain { --t: var(--ink-2); --t-deep: var(--ink-2); --t-soft: var(--sunk); --t-soft-2: var(--surface-2); }
