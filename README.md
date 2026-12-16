@@ -2,6 +2,10 @@
 
 A holiday gift planner. Keep the little things people mention during the year, turn them into gift ideas, track the shopping and the budget, get everything wrapped, and plan with family and friends. *Mpho* means "gift" in Sesotho and Setswana.
 
+## Link to live app
+
+https://gift-holiday-planner-production.up.railway.app/
+
 ## Run it
 
 You need Node 24 or newer.
